@@ -1,0 +1,102 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #263550);
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    background: #182235;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px #0005;
+}
+
+h1 {
+    text-align: center;
+    font-size: 25px;
+}
+
+.container > p {
+    text-align: center;
+    color: #aab6ca;
+}
+
+.password-box {
+    display: flex;
+    margin-top: 25px;
+    background: #101827;
+    border: 1px solid #46536a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 0 15px;
+    background: #34435c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.strength-bar {
+    height: 8px;
+    background: #39465a;
+    border-radius: 20px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#strengthFill {
+    height: 100%;
+    width: 0%;
+    transition: 0.3s;
+}
+
+.rule {
+    margin: 13px 0;
+    font-size: 14px;
+    color: #ff5e68;
+}
+
+.rule::before {
+    content: "✗ ";
+}
+
+.rule.valid {
+    color: #42e695;
+}
+
+.rule.valid::before {
+    content: "✓ ";
+}
+
+#warning {
+    font-size: 14px;
+    color: #ff646e;
+}
+
+#warning.good {
+    color: #42e695;
+}
